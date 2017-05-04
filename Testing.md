@@ -1,0 +1,2 @@
+## [Jest](https://facebook.github.io/jest/)
+We use Jest as a test framework. It has built-in test coverage reporting feature too. It's easy to activate using `--coverage`. The tool doesn't need any other configuration.
