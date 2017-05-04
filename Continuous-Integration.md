@@ -15,6 +15,7 @@ install:                                          # these are the dependencies f
 script:                                           # these are the scripts that are run, as defined by package.json
  - npm run analyze                                # run the static analysis tool
  - npm run build                                  # run the bundling and minifying tool (webpack)
+ - npm run test                                   # run the testing tool
 ```
 
 More information about the scripts can be found in the article [Static Code Analysis](https://github.com/martonbognar/WebGLMath/wiki/Static-Code-Analysis) and [Webpack](https://github.com/martonbognar/WebGLMath/wiki/Webpack).
